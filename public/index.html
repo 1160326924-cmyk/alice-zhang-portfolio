@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alice Zhang’s personal portfolio in marketing, creativity, photography and design.">
+  <meta name="theme-color" content="#fff8ed">
+  <title>Alice Zhang — Portfolio</title>
+  <link rel="icon" href="images/sticker-stars.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=lvji-code-toggle">
+  <script src="navigation.js" defer></script>
+  <script src="vendor/gsap-3.13.0.min.js" defer></script>
+  <script src="vendor/gsap-flip-3.13.0.min.js" defer></script>
+  <script src="vendor/gsap-scroll-trigger-3.13.0.min.js" defer></script>
+  <script src="confetti.js" type="module"></script>
+  <script src="about.js" type="module"></script>
+  <script src="experience.js" type="module"></script>
+  <script src="internship-gallery.js" type="module"></script>
+  <script src="creative-works.js" type="module"></script>
+  <script src="design-gallery.js?v=collage-selection" type="module"></script>
+  <script src="photography.js" type="module"></script>
+  <script src="video-gallery.js" type="module"></script>
+  <script src="vibe-gallery.js?v=lvji-code-toggle" type="module"></script>
+  <script src="contact.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">INTERNSHIP</a>
+      <a href="#creative-works">Creative Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home" id="home" tabindex="-1" aria-labelledby="page-title">
+      <div class="home-scene">
+        <div class="introduction">
+          <h1 id="page-title">
+            <img src="images/hi-i-am-alice.webp" alt="Hi I am Alice!" width="1641" height="267" fetchpriority="high">
+          </h1>
+          <p>User Growth · Marketing · Creator · Photography</p>
+        </div>
+
+        <div class="scrapbook-space">
+          <div class="scrapbook">
+
+            <div class="decorations" aria-hidden="true">
+              <span class="piece gingham-paper"></span>
+              <span class="piece paper-scrap"></span>
+              <img class="piece film" src="images/sticker-film.png" alt="" draggable="false">
+              <img class="piece flowers" src="images/sticker-flowers.png" alt="" draggable="false">
+              <img class="piece gold-stars" src="images/sticker-stars.png" alt="" draggable="false">
+              <span class="piece satin-ribbon"></span>
+              <span class="piece coffee-sticker"></span>
+            </div>
+
+            <figure class="piece polaroid" aria-hidden="true">
+              <img src="images/home-clipped-polaroid.webp" alt="" width="1050" height="1400" fetchpriority="high" draggable="false">
+            </figure>
+
+            <a class="piece sticker sticker--id" href="#about" aria-label="About Me">
+              <img class="sticker-object badge" src="images/sticker-id-card.png" alt="" width="897" height="667" draggable="false">
+              <span class="sticker-label" aria-hidden="true">About Me</span>
+            </a>
+
+            <a class="piece sticker sticker--desktop" href="#experience" aria-label="Internship">
+              <span class="sticker-object desktop" aria-hidden="true">
+                <img src="images/home-retro-desktop.jpg" alt="" width="735" height="731" draggable="false">
+                <span class="screen-light"></span>
+              </span>
+              <span class="sticker-label" aria-hidden="true">Internship</span>
+            </a>
+
+            <a class="piece sticker sticker--camera" href="#creative-works" aria-label="Creative Works">
+              <span class="sticker-object camera" aria-hidden="true">
+                <img src="images/sticker-camera.png" alt="" width="263" height="282" draggable="false">
+                <span class="lens-light"></span>
+              </span>
+              <span class="sticker-label" aria-hidden="true">Creative Works</span>
+            </a>
+
+            <a class="piece sticker sticker--envelope" href="#contact" aria-label="Contact">
+              <span class="sticker-object envelope" aria-hidden="true">
+                <span class="envelope-open"></span>
+                <span class="envelope-closed"></span>
+                <span class="envelope-flap"></span>
+              </span>
+              <span class="sticker-label" aria-hidden="true">Contact</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-placeholder section-about" id="about" tabindex="-1" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <div class="about-profile">
+        <div class="about-profile__info" lang="zh-CN">
+          <h3 class="about-profile__name">你好，我是<span class="about-profile__name-accent">张爱仪</span></h3>
+          <div class="about-profile__intro">
+            <p class="about-profile__lead">我是一个对世界充满好奇、总有新想法的人。</p>
+            <p>工作中，我喜欢从数据和用户中寻找答案，用 AI 解锁创意的更多可能，探索品牌与人的连接方式；生活里，我喜欢背着相机去看世界，用镜头和影像收藏生活里的灵感与惊喜</p>
+          </div>
+          <dl class="about-education">
+            <div><dt>上海外国语大学</dt><dd>新闻与传播 · 硕士在读</dd></div>
+            <div><dt>华南师范大学</dt><dd>网络与新媒体 · 本科</dd></div>
+          </dl>
+          <ul class="about-traits" aria-label="性格标签">
+            <li class="about-trait">
+              <button type="button" lang="en" aria-describedby="trait-isfp">ISFP</button>
+              <span class="about-trait__note" id="trait-isfp" lang="en" role="tooltip">I notice the little details and like to express what I see through images.</span>
+            </li>
+            <li class="about-trait">
+              <button type="button" aria-describedby="trait-curious">好奇心强</button>
+              <span class="about-trait__note" id="trait-curious" lang="en" role="tooltip">I like finding out why things work and trying a different approach.</span>
+            </li>
+            <li class="about-trait">
+              <button type="button" aria-describedby="trait-energy">高能量</button>
+              <span class="about-trait__note" id="trait-energy" lang="en" role="tooltip">I get energized by picking up a new idea and making it real.</span>
+            </li>
+            <li class="about-trait">
+              <button type="button" aria-describedby="trait-online">5g冲浪选手</button>
+              <span class="about-trait__note" id="trait-online" lang="en" role="tooltip">I keep up with online trends and save ideas that catch my eye.</span>
+            </li>
+            <li class="about-trait">
+              <button type="button" aria-describedby="trait-collaboration">沟通协作</button>
+              <span class="about-trait__note" id="trait-collaboration" lang="en" role="tooltip">I listen, share ideas, and work with teammates to move projects forward.</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="about-portrait">
+          <span class="about-portrait__shape about-portrait__shape--arch" aria-hidden="true"></span>
+          <span class="about-portrait__shape about-portrait__shape--sun" aria-hidden="true"></span>
+          <span class="about-portrait__shape about-portrait__shape--tile" aria-hidden="true"></span>
+          <img src="images/about-alice.webp" alt="Alice Zhang" width="1004" height="1566" loading="lazy" decoding="async">
+        </figure>
+        <div class="about-skills" lang="zh-CN" role="group" aria-label="技能卡片，点击翻面查看详情">
+          <button class="about-skill about-skill--language" type="button" aria-label="语言能力" aria-pressed="false">
+            <span class="about-skill__turn">
+              <span class="about-skill__face about-skill__front" aria-hidden="true">
+                <strong>语言能力</strong>
+                <span lang="en">Languages</span>
+              </span>
+              <span class="about-skill__face about-skill__back" id="skill-language" aria-hidden="true">
+                <strong>雅思 7.5</strong>
+                <span>口语、写作 7.0</span>
+              </span>
+            </span>
+          </button>
+          <button class="about-skill about-skill--data" type="button" aria-label="数据分析" aria-pressed="false">
+            <span class="about-skill__turn">
+              <span class="about-skill__face about-skill__front" aria-hidden="true">
+                <strong>数据分析</strong>
+                <span lang="en">Data Analysis</span>
+              </span>
+              <span class="about-skill__face about-skill__back" id="skill-data" aria-hidden="true">
+                <strong lang="en">EXCEL</strong>
+                <span lang="en">VLOOKUP</span>
+                <span>数据透视表</span>
+              </span>
+            </span>
+          </button>
+          <button class="about-skill about-skill--ai" type="button" aria-label="AI应用" aria-pressed="false">
+            <span class="about-skill__turn">
+              <span class="about-skill__face about-skill__front" aria-hidden="true">
+                <strong>AI应用</strong>
+                <span lang="en">Applied AI</span>
+              </span>
+              <span class="about-skill__face about-skill__back" id="skill-ai" aria-hidden="true">
+                <span>AI 工作流</span>
+                <span>AI 小程序</span>
+              </span>
+            </span>
+          </button>
+          <button class="about-skill about-skill--content" type="button" aria-label="内容创作" aria-pressed="false">
+            <span class="about-skill__turn">
+              <span class="about-skill__face about-skill__front" aria-hidden="true">
+                <strong>内容创作</strong>
+                <span lang="en">Content Creation</span>
+              </span>
+              <span class="about-skill__face about-skill__back" id="skill-content" aria-hidden="true">
+                <span>剪映 · 可画</span>
+                <span lang="en">Photoshop</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="section-placeholder section-experience" id="experience" tabindex="-1" aria-labelledby="experience-title">
+      <div class="experience-heading">
+        <h2 id="experience-title">INTERNSHIP</h2>
+        <p>A JOURNEY THROUGH MARKETING &amp; CREATIVITY</p>
+      </div>
+      <div class="experience-content">
+        <div class="experience-summary" lang="zh-CN">
+          <p>从达人营销到增长运营，我逐渐建立起对品牌出海与用户增长的系统认知。从用户洞察、内容策划到广告优化、销售转化，我不断尝试用数据发现问题，用创意寻找解法。</p>
+          <p>两段经历也让我从最初的任务执行者，逐渐成长为能够独立分析业务、提出优化策略并推动落地的实践者。</p>
+        </div>
+      <div class="experience-cards">
+        <button class="experience-card experience-card--xtool" type="button" aria-label="打开 xTool 实习明信片" aria-describedby="xtool-role xtool-meta" aria-haspopup="dialog" aria-controls="project-xtool">
+          <span class="experience-card__turn">
+            <span class="experience-card__front">
+              <span class="experience-card__photo">
+                <img src="images/experience-xtool-stamp.webp" alt="" width="720" height="720" loading="lazy">
+              </span>
+              <span class="experience-card__caption">
+                <span class="experience-card__company">
+                  <strong>xTool</strong><span lang="zh-CN">产品营销部</span>
+                </span>
+                <span class="experience-card__role" id="xtool-role" lang="zh-CN">用户增长运营</span>
+                <span class="experience-card__meta" id="xtool-meta">
+                  <time datetime="2026-05">2026.5</time>-<time datetime="2026-09">2026.9</time>
+                </span>
+              </span>
+            </span>
+          </span>
+        </button>
+
+        <button class="experience-card experience-card--cupshe" type="button" aria-label="打开 CUPSHE 实习明信片" aria-describedby="cupshe-role cupshe-meta" aria-haspopup="dialog" aria-controls="project-cupshe">
+          <span class="experience-card__turn">
+            <span class="experience-card__front">
+              <span class="experience-card__photo">
+                <img src="images/experience-cupshe-stamp.webp" alt="" width="720" height="720" loading="lazy">
+              </span>
+              <span class="experience-card__caption">
+                <span class="experience-card__company">
+                  <strong>CUPSHE</strong><span lang="zh-CN">营销中心</span>
+                </span>
+                <span class="experience-card__role" id="cupshe-role" lang="zh-CN">海外KOL营销</span>
+                <span class="experience-card__meta" id="cupshe-meta">
+                  <time datetime="2025-10">2025.10</time>-<time datetime="2026-02">2026.2</time>
+                </span>
+              </span>
+            </span>
+          </span>
+        </button>
+      </div>
+      </div>
+    </section>
+    <section class="section-placeholder section-creative" id="creative-works" tabindex="-1" aria-labelledby="creative-works-title">
+      <div class="creative-heading">
+        <h2 id="creative-works-title">Creative Works</h2>
+        <p>A LITTLE SPACE FOR MY IDEAS &amp; CREATIONS</p>
+      </div>
+      <div class="work-folders" lang="zh-CN">
+        <button class="work-folder work-folder--coding" type="button" aria-haspopup="dialog" aria-controls="vibe-gallery">
+          <span class="work-folder__art" aria-hidden="true">
+            <span class="work-folder__back"></span>
+            <img class="work-folder__photo" src="images/lvji/08.webp" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/lvji/01.webp" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/lvji/10.webp" alt="" loading="lazy">
+            <span class="work-folder__pocket"></span>
+          </span>
+          <span class="work-folder__caption">
+            <span class="work-folder__label"><span lang="en">vibe coding</span>作品</span>
+            <span class="work-folder__description" lang="en">Websites &amp; Interactive Projects</span>
+          </span>
+        </button>
+
+        <button class="work-folder work-folder--design" type="button" aria-haspopup="dialog" aria-controls="design-gallery">
+          <span class="work-folder__art" aria-hidden="true">
+            <span class="work-folder__back"></span>
+            <img class="work-folder__photo" src="images/design/wechat-layout-03.webp" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/design/poster-design-03.webp" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/design/ip-01.webp" alt="" loading="lazy">
+            <span class="work-folder__pocket"></span>
+          </span>
+          <span class="work-folder__caption">
+            <span class="work-folder__label">设计作品</span>
+            <span class="work-folder__description" lang="en">Graphic Design &amp; Layout</span>
+          </span>
+        </button>
+
+        <button class="work-folder work-folder--photo" type="button" aria-haspopup="dialog" aria-controls="photo-gallery">
+          <span class="work-folder__art" aria-hidden="true">
+            <span class="work-folder__back"></span>
+            <img class="work-folder__photo" src="images/photography/02-thumb.webp" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/photography/01-thumb.webp" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/photography/14-thumb.webp" alt="" loading="lazy">
+            <span class="work-folder__pocket"></span>
+          </span>
+          <span class="work-folder__caption">
+            <span class="work-folder__label">摄影作品</span>
+            <span class="work-folder__description" lang="en">Photography &amp; Travel</span>
+          </span>
+        </button>
+
+        <button class="work-folder work-folder--video" type="button" aria-haspopup="dialog" aria-controls="video-gallery">
+          <span class="work-folder__art" aria-hidden="true">
+            <span class="work-folder__back"></span>
+            <img class="work-folder__photo" src="images/video-journey-together.png" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/video-my-life.png" alt="" loading="lazy">
+            <img class="work-folder__photo" src="images/video-cultural-vein/02.webp" alt="" loading="lazy">
+            <span class="work-folder__pocket"></span>
+          </span>
+          <span class="work-folder__caption">
+            <span class="work-folder__label">视频作品</span>
+            <span class="work-folder__description" lang="en">Video Editing &amp; Storytelling</span>
+          </span>
+        </button>
+      </div>
+    </section>
+    <section class="section-placeholder section-contact" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="contact-heading">
+        <h2 id="contact-title">Contact Me</h2>
+        <p>I'd love to hear from you</p>
+      </div>
+      <div class="contact-scene" lang="zh-CN">
+        <div class="contact-phone">
+          <button class="contact-phone__answer" type="button" aria-expanded="false" aria-controls="contact-details">
+            <span class="contact-phone__art" aria-hidden="true">
+              <span class="contact-phone__waves"></span>
+              <canvas class="contact-phone__cord"></canvas>
+              <img class="contact-phone__base" src="images/contact-phone-base.webp" alt="" width="600" height="621" draggable="false">
+              <span class="contact-phone__receiver">
+                <img src="images/contact-phone-receiver.webp" alt="" width="850" height="274" draggable="false">
+                <span class="contact-phone__socket"></span>
+              </span>
+            </span>
+            <span class="contact-phone__prompt">
+              点击接听电话
+              <span class="contact-phone__arrow" aria-hidden="true">↑</span>
+            </span>
+          </button>
+        </div>
+        <div class="contact-details" id="contact-details" lang="en" inert>
+          <h3>
+            <span class="contact-details__say">SAY</span>
+            <span class="contact-details__hello">HELLO</span>
+          </h3>
+          <p class="contact-details__name">ALICE ZHANG</p>
+          <dl>
+            <div><dt>WECHAT</dt><dd>Naiveline_1204</dd></div>
+            <div><dt>TEL</dt><dd><a href="tel:+8613825182912">13825182912</a></dd></div>
+            <div><dt>EMAIL</dt><dd><a href="mailto:1160326924@qq.com">1160326924@qq.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="experience-postcard experience-postcard--xtool" id="project-xtool" aria-labelledby="project-xtool-title" lang="zh-CN">
+    <div class="experience-postcard__paper">
+      <div class="experience-postcard__layout">
+        <div class="experience-postcard__media">
+          <div class="experience-postcard__postal" aria-hidden="true">
+            <img class="experience-postcard__mark experience-postcard__mark--wax" src="images/experience-xtool-wax.webp" alt="" width="360" height="360" loading="lazy">
+          </div>
+          <div class="postcard-gallery">
+            <div class="postcard-gallery__track" role="region" aria-label="xTool 实习作品，可横向滑动" tabindex="0">
+              <div class="postcard-gallery__slide">
+                <h3>01 广告素材</h3>
+                <div class="postcard-gallery__frame"><video src="xtool-media/ad-1.mp4" poster="xtool-media/ad-1.jpg" controls playsinline preload="none" aria-label="广告素材视频 1"></video></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>01 广告素材</h3>
+                <div class="postcard-gallery__frame"><video src="xtool-media/ad-2.mp4" poster="xtool-media/ad-2.jpg" controls playsinline preload="none" aria-label="广告素材视频 2"></video></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>01 广告素材</h3>
+                <div class="postcard-gallery__frame"><video src="xtool-media/ad-3.mp4" poster="xtool-media/ad-3.jpg" controls playsinline preload="none" aria-label="广告素材视频 3"></video></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>01 广告素材</h3>
+                <div class="postcard-gallery__frame"><video class="postcard-gallery__video--square" src="xtool-media/ad-4.mp4" poster="xtool-media/ad-4.jpg" controls playsinline preload="none" aria-label="广告素材视频 4"></video></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>02 爆款视频拆解</h3>
+                <div class="postcard-gallery__frame"><a href="xtool-media/viral-video-analysis.jpg" target="_blank" rel="noopener" aria-label="在新标签页查看爆款视频拆解原图"><img src="xtool-media/viral-video-analysis.jpg" alt="爆款视频拆解" loading="lazy"></a></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>03 父亲节contest</h3>
+                <div class="postcard-gallery__frame"><a href="xtool-media/fathers-day-contest.jpg" target="_blank" rel="noopener" aria-label="在新标签页查看父亲节contest原图"><img src="xtool-media/fathers-day-contest.jpg" alt="父亲节contest" loading="lazy"></a></div>
+              </div>
+            </div>
+            <div class="postcard-gallery__dots" role="group" aria-label="切换 xTool 实习作品">
+              <button type="button" aria-label="广告素材 1" aria-current="true"></button>
+              <button type="button" aria-label="广告素材 2"></button>
+              <button type="button" aria-label="广告素材 3"></button>
+              <button type="button" aria-label="广告素材 4"></button>
+              <button type="button" aria-label="爆款视频拆解"></button>
+              <button type="button" aria-label="父亲节contest"></button>
+            </div>
+          </div>
+        </div>
+        <div class="experience-postcard__story" role="region" aria-labelledby="project-xtool-title" tabindex="0">
+          <h2 id="project-xtool-title"><span lang="en">xTool (Atomm)</span> · <span class="experience-postcard__title-cn">用户增长运营实习生</span></h2>
+          <h3>实习内容</h3>
+          <p>参与 Atomm 海外市场冷启动，围绕 Meta 广告投放、目标人群洞察、内容策略及转化链路优化，探索产品海外用户增长路径。</p>
+
+          <h3>01. 先理解用户，再寻找增长机会
+            <span class="experience-postcard__subtitle" lang="en">Consumer Insights &amp; User Research</span>
+          </h3>
+          <p>通过用户调研，我开始尝试从创作目的、使用场景和核心痛点理解不同用户，形成更加具体的用户画像。这让我意识到，营销不能只从产品有什么出发，更要思考用户为什么需要它，以及不同的人会被什么打动。</p>
+
+          <h3>02. 从爆款中提炼规律
+            <span class="experience-postcard__subtitle" lang="en">Competitive Research &amp; Content Strategy</span>
+          </h3>
+          <p>我通过分析 400 条竞品视频，从选题、达人、标签和互动机制中寻找内容规律，最终提炼出 DIY 礼物、副业变现和 ASMR 制作三类内容方向。这让我逐渐建立起内容研究的方法：不只是单纯模仿爆款，而是可以从中寻找规律，再结合自己的产品和用户重新创造。</p>
+
+          <h3>03. 从趋势洞察到创意落地
+            <span class="experience-postcard__subtitle" lang="en">Creative Strategy &amp; Content Innovation</span>
+          </h3>
+          <p>在素材策划的过程中，我主动关注海外社媒趋势和用户真实创作内容，寻找产品与热门话题的结合点。内容探索让我逐渐形成了自己的创意方法：从趋势中发现机会，从用户内容中寻找灵感，再通过数据验证创意的价值。</p>
+
+          <h3>04. 从数据异常中找到真正的问题
+            <span class="experience-postcard__subtitle" lang="en">Conversion Analysis &amp; Product Optimization</span>
+          </h3>
+          <p>在投放复盘中，我发现大量用户点击注册后却没有完成注册，于是进一步排查注册流程，发现操作繁琐和权益展示不明显是主要问题。我向产品团队提出注册页优化方案并推动上线，将注册完成率从 3% 提升至 8.67%。这次经历让我学会跳出营销环节看问题：有时候增长的突破口不在广告，而在用户体验本身。</p>
+        </div>
+      </div>
+      <form method="dialog">
+        <button class="experience-project__close" type="submit" aria-label="关闭 xTool 明信片" autofocus>×</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="experience-postcard experience-postcard--cupshe" id="project-cupshe" aria-labelledby="project-cupshe-title" lang="zh-CN">
+    <div class="experience-postcard__paper">
+      <div class="experience-postcard__layout">
+        <div class="experience-postcard__media">
+          <div class="experience-postcard__postal" aria-hidden="true">
+            <img class="experience-postcard__mark experience-postcard__mark--ink" src="images/experience-cupshe-postmark.webp" alt="" width="520" height="260" loading="lazy">
+          </div>
+          <div class="postcard-gallery">
+            <div class="postcard-gallery__track" role="region" aria-label="CUPSHE 实习作品，可横向滑动" tabindex="0">
+              <div class="postcard-gallery__slide">
+                <h3>01 达人Brief</h3>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/creator-brief.jpg" target="_blank" rel="noopener" aria-label="在新标签页查看达人Brief原图"><img src="cupshe-media/creator-brief.jpg" alt="达人Brief" loading="lazy"></a></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>02 达人视频案例</h3>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-1.jpg" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 1原图"><img src="cupshe-media/case-1.jpg" alt="达人视频案例 1" loading="lazy"></a></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>02 达人视频案例</h3>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-2.png" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 2原图"><img src="cupshe-media/case-2.png" alt="达人视频案例 2" loading="lazy"></a></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>02 达人视频案例</h3>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-3.png" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 3原图"><img src="cupshe-media/case-3.png" alt="达人视频案例 3" loading="lazy"></a></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>02 达人视频案例</h3>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-4.png" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 4原图"><img src="cupshe-media/case-4.png" alt="达人视频案例 4" loading="lazy"></a></div>
+              </div>
+              <div class="postcard-gallery__slide">
+                <h3>02 达人视频案例</h3>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-5.jpg" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 5原图"><img src="cupshe-media/case-5.jpg" alt="达人视频案例 5" loading="lazy"></a></div>
+              </div>
+            </div>
+            <div class="postcard-gallery__dots" role="group" aria-label="切换 CUPSHE 实习作品">
+              <button type="button" aria-label="达人Brief" aria-current="true"></button>
+              <button type="button" aria-label="达人视频案例 1"></button>
+              <button type="button" aria-label="达人视频案例 2"></button>
+              <button type="button" aria-label="达人视频案例 3"></button>
+              <button type="button" aria-label="达人视频案例 4"></button>
+              <button type="button" aria-label="达人视频案例 5"></button>
+            </div>
+          </div>
+        </div>
+        <div class="experience-postcard__story" role="region" aria-labelledby="project-cupshe-title" tabindex="0">
+          <h2 id="project-cupshe-title"><span lang="en">Cupshe</span>(<span class="experience-postcard__title-cn">服装</span>) · <span class="experience-postcard__title-cn">海外</span> <span lang="en">KOL</span> <span class="experience-postcard__title-cn">营销实习生</span></h2>
+          <h3>实习内容</h3>
+          <p>参与 Cupshe 北美市场达人营销与新品推广，围绕品牌曝光和销售转化，负责海外达人合作、内容策划、数据复盘及寄样策略优化，推动达人营销从内容种草到销售转化。</p>
+
+          <h3>01. 从生活中寻找营销灵感
+            <span class="experience-postcard__subtitle" lang="en">Market Insights &amp; Campaign Planning</span>
+          </h3>
+          <p>在 Bahamas 新品推广中，我结合上新节点、泳衣品类特点和消费者年末出游需求，提出「新年旅行」内容主题，让产品自然融入旅行场景。这让我逐渐学会跳出产品本身，从消费者的生活方式中寻找营销切入点。</p>
+
+          <h3>02. 学会与不同的人合作
+            <span class="experience-postcard__subtitle" lang="en">Influencer Marketing</span>
+          </h3>
+          <p>独立推进 100+ 位海外达人的合作后，我发现达人营销并不是简单地寻找流量，而是找到品牌与创作者之间的契合点。从受众画像、内容风格到沟通方式，我逐渐摸索出达人筛选与合作管理的方法，也锻炼了跨文化沟通和项目统筹能力。</p>
+
+          <h3>03. 培养对内容的判断力
+            <span class="experience-postcard__subtitle" lang="en">Content Strategy &amp; Creative Optimization</span>
+          </h3>
+          <p>通过持续追踪竞品和分析达人视频，我开始关注什么样的开头能吸引用户、什么样的场景能自然带出产品卖点，并将这些观察转化为具体的 Brief 优化。这让我意识到，好的营销内容不是生硬地展示产品，而是找到品牌表达、创作者风格与用户兴趣之间的平衡。</p>
+
+          <h3>04. 建立数据驱动的思考方式
+            <span class="experience-postcard__subtitle" lang="en">Data Analysis &amp; Conversion Optimization</span>
+          </h3>
+          <p>一次高进站、低加购的合作复盘，让我学会不再简单地将销售表现归因于内容，而是沿着转化链路寻找真正的问题。最终通过调整商品组合改善了转化表现，也让我认识到：数据分析的意义不只是解释结果，而是帮助自己做出更有依据的判断。</p>
+        </div>
+      </div>
+      <form method="dialog">
+        <button class="experience-project__close" type="submit" aria-label="关闭 CUPSHE 明信片" autofocus>×</button>
+      </form>
+    </div>
+  </dialog>
+  <dialog class="experience-project folder-gallery" id="folder-gallery" aria-labelledby="folder-gallery-title" lang="zh-CN">
+    <form method="dialog">
+      <button class="experience-project__close" type="submit" aria-label="关闭预览" autofocus>×</button>
+    </form>
+    <h2 id="folder-gallery-title"></h2>
+    <p class="experience-project__role">示意预览</p>
+    <div class="folder-gallery__images"></div>
+  </dialog>
+  <dialog class="artwork-gallery vibe-gallery" id="vibe-gallery" aria-label="Vibe Coding 作品" lang="zh-CN">
+    <form method="dialog">
+      <button class="experience-project__close" type="submit" aria-label="关闭 Vibe Coding 作品">×</button>
+    </form>
+    <div class="vibe-gallery__scroll" role="region" aria-label="滚动浏览作品章节" tabindex="0" autofocus>
+      <div class="vibe-story">
+        <div class="vibe-story__device">
+          <div class="vibe-carousel vibe-carousel--travel is-active" data-vibe-preview role="group" aria-roledescription="轮播" aria-label="旅迹喵小程序截图">
+            <details class="vibe-story__travel-code">
+              <summary>
+                <span class="vibe-story__code-show">点击查看二维码</span>
+                <span class="vibe-story__code-hide">收起二维码</span>
+              </summary>
+              <img src="images/lvji/mini-program-code.jpg" alt="旅迹喵微信小程序码" width="430" height="430" decoding="async">
+            </details>
+            <div class="vibe-carousel__stage" id="vibe-phone-slides">
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 1 张，共 10 张" aria-hidden="false">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/01.webp" alt="旅迹喵首页" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 2 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/02.webp" alt="发现页与收藏清单" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 3 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/03.webp" alt="上海美食清单" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 4 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/04.webp" alt="上海旅程行程" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 5 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/05.webp" alt="北京旅程行李清单" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 6 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/06.webp" alt="记录旅途照片和感想" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 7 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/07.webp" alt="上海旅程的照片与记录" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 8 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/08.webp" alt="上海旅程回顾与评分" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 9 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/09.webp" alt="点亮北京的旅行成就" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+              <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 10 张，共 10 张" aria-hidden="true">
+                <div class="vibe-phone__screen">
+                  <img src="images/lvji/10.webp" alt="我的足迹地图" width="745" height="1620" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="vibe-carousel__controls">
+              <button class="vibe-carousel__arrow" type="button" data-direction="-1" aria-label="上一张截图" aria-controls="vibe-phone-slides">‹</button>
+              <div class="vibe-carousel__dots" role="group" aria-label="选择截图">
+                <button type="button" aria-label="第 1 张：旅迹喵首页" aria-current="true"></button>
+                <button type="button" aria-label="第 2 张：发现页与收藏清单"></button>
+                <button type="button" aria-label="第 3 张：上海美食清单"></button>
+                <button type="button" aria-label="第 4 张：上海旅程行程"></button>
+                <button type="button" aria-label="第 5 张：北京旅程行李清单"></button>
+                <button type="button" aria-label="第 6 张：记录旅途照片和感想"></button>
+                <button type="button" aria-label="第 7 张：上海旅程的照片与记录"></button>
+                <button type="button" aria-label="第 8 张：上海旅程回顾与评分"></button>
+                <button type="button" aria-label="第 9 张：点亮北京的旅行成就"></button>
+                <button type="button" aria-label="第 10 张：我的足迹地图"></button>
+              </div>
+              <button class="vibe-carousel__arrow" type="button" data-direction="1" aria-label="下一张截图" aria-controls="vibe-phone-slides">›</button>
+            </div>
+            <span class="vibe-carousel__status" role="status"></span>
+          </div>
+          <div class="skill-workflow" data-vibe-preview inert aria-hidden="true" role="group" aria-label="Skill 操作步骤">
+            <ol class="skill-workflow__timeline" aria-label="步骤时间轴">
+              <li>
+                <button class="skill-workflow__node-number" type="button" aria-controls="matrix-step-01" aria-label="01 调用skill，填入要求" aria-current="step">01</button>
+              </li>
+              <li>
+                <button class="skill-workflow__node-number" type="button" aria-controls="matrix-step-02" aria-label="02 自动生成生图prompt">02</button>
+              </li>
+              <li>
+                <button class="skill-workflow__node-number" type="button" aria-controls="matrix-step-03" aria-label="03 自动生成文案">03</button>
+              </li>
+              <li>
+                <button class="skill-workflow__node-number" type="button" aria-controls="matrix-step-04" aria-label="04 完成生图">04</button>
+              </li>
+            </ol>
+            <div class="skill-workflow__steps" role="region" aria-label="滚动浏览 Skill 示意图" tabindex="0">
+              <section class="skill-workflow__step" id="matrix-step-01" aria-labelledby="matrix-title-01">
+                <h3 id="matrix-title-01"><span>01</span> 调用skill，填入要求</h3>
+                <img class="skill-workflow__image skill-workflow__image--invoke" src="images/matrix/invoke.webp" alt="调用 Skill 并填写旧物改造主题和创作要求的界面" width="1326" height="1884" loading="lazy" decoding="async">
+              </section>
+              <section class="skill-workflow__step" id="matrix-step-02" aria-labelledby="matrix-title-02">
+                <h3 id="matrix-title-02"><span>02</span> 自动生成生图prompt</h3>
+                <img class="skill-workflow__image" src="images/matrix/prompt.webp" alt="Skill 生成的英文图像提示词与对应场景" width="1598" height="1012" loading="lazy" decoding="async">
+              </section>
+              <section class="skill-workflow__step" id="matrix-step-03" aria-labelledby="matrix-title-03">
+                <h3 id="matrix-title-03"><span>03</span> 自动生成文案</h3>
+                <img class="skill-workflow__image" src="images/matrix/copy.webp" alt="Skill 生成的英文发布文案及中文释义" width="1574" height="1012" loading="lazy" decoding="async">
+              </section>
+              <section class="skill-workflow__step" id="matrix-step-04" aria-labelledby="matrix-title-04">
+                <h3 id="matrix-title-04"><span>04</span> 完成生图</h3>
+                <div class="vibe-carousel vibe-carousel--skill" role="group" aria-roledescription="轮播" aria-label="Skill 生图作品">
+                  <div class="vibe-carousel__stage" id="matrix-result-slides">
+                    <div class="vibe-carousel__slide" role="group" aria-label="第 1 张，共 6 张" aria-hidden="false">
+                      <img src="images/matrix/skill1.webp" alt="废旧布料改造主题封面" width="1012" height="1350" loading="lazy" decoding="async">
+                    </div>
+                    <div class="vibe-carousel__slide" role="group" aria-label="第 2 张，共 6 张" aria-hidden="true">
+                      <img src="images/matrix/skill3.webp" alt="毛毡披萨" width="1012" height="1350" loading="lazy" decoding="async">
+                    </div>
+                    <div class="vibe-carousel__slide" role="group" aria-label="第 3 张，共 6 张" aria-hidden="true">
+                      <img src="images/matrix/skill4.webp" alt="木板改造主题封面" width="1012" height="1350" loading="lazy" decoding="async">
+                    </div>
+                    <div class="vibe-carousel__slide" role="group" aria-label="第 4 张，共 6 张" aria-hidden="true">
+                      <img src="images/matrix/skill5.webp" alt="厨房主题木质挂板" width="1012" height="1350" loading="lazy" decoding="async">
+                    </div>
+                    <div class="vibe-carousel__slide" role="group" aria-label="第 5 张，共 6 张" aria-hidden="true">
+                      <img src="images/matrix/skill6.webp" alt="针织蘑菇摆件" width="1012" height="1350" loading="lazy" decoding="async">
+                    </div>
+                    <div class="vibe-carousel__slide" role="group" aria-label="第 6 张，共 6 张" aria-hidden="true">
+                      <img src="images/matrix/skill7.webp" alt="奶牛图案木质挂板" width="1012" height="1350" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                  <div class="vibe-carousel__controls">
+                    <button class="vibe-carousel__arrow" type="button" data-direction="-1" aria-label="上一张成品图" aria-controls="matrix-result-slides">‹</button>
+                    <div class="vibe-carousel__dots" role="group" aria-label="选择成品图">
+                      <button type="button" aria-label="第 1 张：废旧布料改造主题封面" aria-current="true"></button>
+                      <button type="button" aria-label="第 2 张：毛毡披萨"></button>
+                      <button type="button" aria-label="第 3 张：木板改造主题封面"></button>
+                      <button type="button" aria-label="第 4 张：厨房主题木质挂板"></button>
+                      <button type="button" aria-label="第 5 张：针织蘑菇摆件"></button>
+                      <button type="button" aria-label="第 6 张：奶牛图案木质挂板"></button>
+                    </div>
+                    <button class="vibe-carousel__arrow" type="button" data-direction="1" aria-label="下一张成品图" aria-controls="matrix-result-slides">›</button>
+                  </div>
+                  <span class="vibe-carousel__status" role="status"></span>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="vibe-story__chapters">
+          <section class="vibe-story__chapter vibe-story__chapter--feature" aria-labelledby="vibe-travel-title">
+            <h2 id="vibe-travel-title">旅迹喵｜你的旅行搭子</h2>
+            <div class="vibe-story__section">
+              <h3>小程序介绍</h3>
+              <p>从出发前的心心念念开始：收藏想去的景点、种草的美食和购物清单，安排好行程，收拾好行囊。旅途中，让每一笔花销、每一张照片、每一个突然冒出的念头都有地方安放。旅程结束后，再回头看看这一路的惊喜与遗憾，给旅行打个分，写下值得分享的体验和下次出发的小提醒。</p>
+              <p>最后，把走过的城市点亮在地图上。让那些曾经去过的地方，不只停留在记忆里，也成为自己旅行版图的一部分。</p>
+            </div>
+            <div class="vibe-story__section">
+              <h3>01. 从生活痛点出发</h3>
+              <p>我一直很喜欢旅行，享受出发前做攻略、旅途中记录点滴，以及结束后回顾每一段旅程。但攻略、行程、照片和旅行账单总是散落在不同的平台，于是我萌生了一个想法：能不能把旅行全过程都装进一个小工具里？</p>
+            </div>
+            <div class="vibe-story__section">
+              <h3>02. 用 AI 把想法变成现实</h3>
+              <p>借助 Claude，我将 AI 融入产品制作的全过程，从梳理需求、规划功能、设计页面，到编写代码、测试和反复调整，一步步完善自己的产品想法。通过不断拆解任务、沟通创意和反馈结果，我最终完成并上线了微信小程序「旅迹喵」。这次实践也让我发现，AI 不只是提高效率的工具，更是拓展创意边界、让更多想法成为现实的好搭档。</p>
+            </div>
+            <span class="vibe-story__hint">向下滚动切换作品</span>
+          </section>
+          <section class="vibe-story__chapter vibe-story__chapter--feature" aria-labelledby="vibe-matrix-title">
+            <h2 id="vibe-matrix-title"><span lang="en">Matrix Upcycle Post</span><span class="vibe-story__skill-title-cn">AI 旧物改造内容创作 Skill</span></h2>
+            <div class="vibe-story__section">
+              <h3>Skill介绍</h3>
+              <p>为 Atomm 矩阵账号打造的 AI 内容创作工具，围绕旧物改造（Upcycling）主题，我将创意构思、视觉素材制作与社媒文案整合为标准化工作流。通过接入即梦 AI 图像生成能力，辅助完成帖子封面、改造成品图及英文发布文案，让内容创作从灵感到成稿更加高效、规范且可复用。</p>
+            </div>
+            <div class="vibe-story__section">
+              <h3>01. 将创作流程模块化</h3>
+              <p>梳理一篇完整 Upcycling 帖子的内容需求，将制作流程拆解为封面设计、成品拼贴图生成和英文发布文案撰写，让不同环节形成标准化的输出。</p>
+            </div>
+            <div class="vibe-story__section">
+              <h3>02. 让 AI 串联内容生产</h3>
+              <p>围绕不同内容产出需求，设计 Skill 的执行流程，结合即梦图像生成能力与脚本处理，将视觉创作和文案生产串联起来，减少重复操作。</p>
+            </div>
+            <div class="vibe-story__section">
+              <h3>03. 从工具使用到流程设计</h3>
+              <p>这次实践让我开始思考如何把个人的工作经验转化为 AI 可以执行的流程。相比单纯使用 AI 生成内容，我更希望通过 Skill 设计，让创意生产变得可复用、可扩展。</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="artwork-gallery photo-gallery" id="photo-gallery" aria-label="摄影作品" aria-describedby="photo-gallery-intro" lang="zh-CN">
+    <form method="dialog">
+      <button class="experience-project__close" type="submit" aria-label="关闭摄影作品" autofocus>×</button>
+    </form>
+    <p class="artwork-gallery__intro" id="photo-gallery-intro">
+      <span>我喜欢带着相机四处走走，在陌生的城市寻找新鲜感，在熟悉的风景里发现惊喜。</span>
+      <span>把沿途的光影、偶遇和心动，都收藏进镜头里。</span>
+    </p>
+    <div class="depth-carousel" role="group" aria-label="摄影作品轮播">
+      <div class="depth-carousel__viewport" tabindex="0" aria-label="照片预览，按左右方向键切换">
+        <div class="depth-carousel__stage"></div>
+      </div>
+      <div class="depth-carousel__controls">
+        <button type="button" data-photo-step="-1" aria-label="上一张" title="上一张">‹</button>
+        <button type="button" class="depth-carousel__play" aria-label="暂停自动播放" title="暂停自动播放">Ⅱ</button>
+        <button type="button" data-photo-step="1" aria-label="下一张" title="下一张">›</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="artwork-gallery design-gallery" id="design-gallery" aria-label="设计作品" aria-describedby="design-gallery-intro" lang="zh-CN">
+    <form method="dialog">
+      <button class="experience-project__close" type="submit" aria-label="关闭设计作品" autofocus>×</button>
+    </form>
+    <p class="artwork-gallery__intro" id="design-gallery-intro">
+      <span>我喜欢用设计给想法一个看得见的形状。</span>
+      <span>从文字排版到视觉创作，在色彩、字体与版式之间寻找灵感，让信息不止于被看见，也能被感受到</span>
+    </p>
+    <div class="focus-carousel" role="group" aria-label="设计作品轮播">
+      <div class="focus-carousel__stage"></div>
+      <div class="focus-carousel__controls">
+        <button type="button" data-design-step="-1" aria-label="上一张" title="上一张">‹</button>
+        <div class="focus-carousel__dots" role="group" aria-label="选择设计作品"></div>
+        <button type="button" data-design-step="1" aria-label="下一张" title="下一张">›</button>
+        <button class="focus-carousel__play" type="button" aria-label="暂停自动播放" title="暂停自动播放">Ⅱ</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="artwork-gallery video-gallery" id="video-gallery" aria-label="视频作品" aria-describedby="video-gallery-intro" lang="zh-CN">
+    <form method="dialog">
+      <button class="experience-project__close" type="submit" aria-label="关闭视频作品" autofocus>×</button>
+    </form>
+    <button class="experience-project__close video-gallery__back" type="button" hidden>返回</button>
+    <div class="video-gallery__content">
+      <p class="artwork-gallery__intro" id="video-gallery-intro">
+        <span>我喜欢用影像记录情绪与表达想法。</span>
+        <span>从真实生活中的温暖与力量，到脑海里关于成长的奇思妙想，让每一个故事都找到自己的表达方式。</span>
+      </p>
+
+      <div class="video-gallery__stage">
+        <div class="video-film-deck" role="group" aria-label="视频封面">
+          <button class="video-film is-current" type="button" aria-controls="video-details" aria-expanded="false" aria-label="查看《医路同行》详情">
+            <span class="video-film__perforations" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+            <span class="video-film__window">
+              <img src="images/video-journey-together.png" width="373" height="210" alt="" draggable="false">
+            </span>
+            <span class="video-film__perforations" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+          </button>
+          <button class="video-film" type="button" aria-controls="video-details" aria-expanded="false" aria-label="切换到《我的人生，不予置评》">
+            <span class="video-film__perforations" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+            <span class="video-film__window">
+              <img src="images/video-my-life/04.webp" width="1200" height="677" alt="" draggable="false">
+            </span>
+            <span class="video-film__perforations" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+          </button>
+          <button class="video-film" type="button" aria-controls="video-details" aria-expanded="false" aria-label="切换到《文脉新绎》">
+            <span class="video-film__perforations" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+            <span class="video-film__window video-film__window--screen">
+              <img src="images/video-cultural-vein/02.webp" width="1200" height="713" alt="" draggable="false">
+            </span>
+            <span class="video-film__perforations" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+          </button>
+        </div>
+
+        <div class="video-gallery__details" id="video-details" hidden>
+          <article class="video-detail" aria-labelledby="journey-video-title" tabindex="-1" hidden>
+            <h2 id="journey-video-title">《医路同行》</h2>
+            <div class="video-stills">
+              <div class="video-stills__arc">
+                <div class="video-stills__cover">
+                  <span class="video-stills__play-label" aria-hidden="true">点击播放视频</span>
+                  <button class="video-stills__frame video-stills__frame--play" type="button" aria-haspopup="dialog" aria-controls="journey-video-player" aria-label="点击播放视频《医路同行》">
+                    <img src="images/video-journey-together.png" width="373" height="210" alt="" loading="lazy">
+                    <span class="video-stills__play-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <span class="video-stills__frame"><img src="images/video-journey-together/01.webp" width="1200" height="675" alt="实践队队长在医院接受采访" loading="lazy"></span>
+                <span class="video-stills__frame"><img src="images/video-journey-together/02.webp" width="1200" height="675" alt="孩子和志愿者一起在桌前画画" loading="lazy"></span>
+                <span class="video-stills__frame"><img src="images/video-journey-together/03.webp" width="1200" height="675" alt="志愿者陪孩子做手工" loading="lazy"></span>
+              </div>
+            </div>
+            <div class="video-detail__copy">
+              <dl>
+                <div>
+                  <dt>作品内容</dt>
+                  <dd>纪录片以活动开展过程为脉络，分为「启程」「探索」和「成长」三个章节，完整并清晰地展现出队员通过一系列课堂和游戏，帮助患儿探索世界、认识自己的特别旅程。</dd>
+                </div>
+                <div><dt>负责工作</dt><dd>选题策划、拍摄、后期剪辑</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="video-detail" aria-labelledby="my-life-video-title" tabindex="-1" hidden>
+            <h2 id="my-life-video-title">《我的人生，不予置评》</h2>
+            <div class="video-stills">
+              <div class="video-stills__arc">
+                <div class="video-stills__cover">
+                  <span class="video-stills__play-label" aria-hidden="true">点击播放视频</span>
+                  <button class="video-stills__frame video-stills__frame--play" type="button" aria-haspopup="dialog" aria-controls="my-life-video-player" aria-label="点击播放视频《我的人生，不予置评》">
+                    <img src="images/video-my-life/04.webp" width="1200" height="677" alt="" loading="lazy">
+                    <span class="video-stills__play-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <span class="video-stills__frame video-stills__frame--screen"><img src="images/video-my-life/01.webp" width="1200" height="717" alt="盒子里的摄像机和两只手办" loading="lazy"></span>
+                <span class="video-stills__frame video-stills__frame--screen"><img src="images/video-my-life/02.webp" width="1200" height="717" alt="小凡坐在电脑旁写字" loading="lazy"></span>
+                <span class="video-stills__frame video-stills__frame--screen"><img src="images/video-my-life/03.webp" width="1200" height="717" alt="摄像机画面里，小凡看向镜头" loading="lazy"></span>
+              </div>
+            </div>
+            <div class="video-detail__copy">
+              <dl>
+                <div>
+                  <dt>作品内容</dt>
+                  <dd>
+                    <p>这是一则关于泡泡玛特的广告，讲述主人公小凡经历语言暴力、自我怀疑后，通过与自我的对话完成成长蜕变的故事。这个找寻自我的故事传递了 zsiga「身上带刺，不被定义」的独特理念，同时满足消费者「构建主体性」的情感需求，帮助构建 IP 与目标人群的链接。</p>
+                  </dd>
+                </div>
+                <div><dt>负责工作</dt><dd>选题策划、拍摄、后期剪辑</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="video-detail" aria-labelledby="cultural-vein-video-title" tabindex="-1" hidden>
+            <h2 id="cultural-vein-video-title">《文脉新绎》</h2>
+            <div class="video-stills">
+              <div class="video-stills__arc">
+                <div class="video-stills__cover">
+                  <span class="video-stills__play-label" aria-hidden="true">点击播放视频</span>
+                  <button class="video-stills__frame video-stills__frame--play video-stills__frame--screen" type="button" aria-haspopup="dialog" aria-controls="cultural-vein-video-player" aria-label="点击播放视频《文脉新绎》">
+                    <img src="images/video-cultural-vein/03.webp" width="1200" height="713" alt="" loading="lazy">
+                    <span class="video-stills__play-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <span class="video-stills__frame video-stills__frame--screen"><img src="images/video-cultural-vein/02.webp" width="1200" height="713" alt="《文脉新绎》封面，敦煌石窟画面与数字敦煌字幕" loading="lazy"></span>
+                <span class="video-stills__frame video-stills__frame--screen"><img src="images/video-cultural-vein/04.webp" width="1200" height="713" alt="手绘中国神话画面组成的长卷" loading="lazy"></span>
+                <span class="video-stills__frame video-stills__frame--screen"><img src="images/video-cultural-vein/01.webp" width="1200" height="713" alt="皮影戏短片与观众评论的拼贴画面" loading="lazy"></span>
+              </div>
+            </div>
+            <div class="video-detail__copy">
+              <dl>
+                <div>
+                  <dt>作品内容</dt>
+                  <dd>以年轻人的创意实践为切入点，从同学将传统神话故事改编为动画的真实案例出发，层层延伸至文化数字化的多元应用与发展趋势。通过由个体到行业的叙事设计，将相对宏观的文化议题转化为生动、易感知的视听表达，探索传统文化与数字技术碰撞下的创新可能。</dd>
+                </div>
+                <div><dt>负责角色</dt><dd>独立选题、拍摄、剪辑、配音</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-timeline" role="group" aria-label="作品时间轴">
+      <div class="video-timeline__arc" aria-hidden="true"></div>
+      <div class="video-timeline__pointer" aria-hidden="true"></div>
+      <div class="video-timeline__stop">
+        <button class="video-timeline__node" type="button" aria-current="true"><span>《医路同行》</span></button>
+      </div>
+      <div class="video-timeline__stop">
+        <button class="video-timeline__node" type="button"><span>《我的人生，不予置评》</span></button>
+      </div>
+      <div class="video-timeline__stop">
+        <button class="video-timeline__node" type="button"><span>《文脉新绎》</span></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="video-player" id="journey-video-player" aria-label="《医路同行》视频播放器" lang="zh-CN">
+    <form method="dialog">
+      <button type="submit" aria-label="关闭播放器" autofocus>×</button>
+    </form>
+    <video controls playsinline preload="none" poster="images/video-journey-together.png" aria-label="《医路同行》">
+      <source src="videos/journey-together.mp4" type="video/mp4">
+      <a href="videos/journey-together.mp4">打开《医路同行》视频</a>
+    </video>
+  </dialog>
+  <dialog class="video-player" id="my-life-video-player" aria-label="《我的人生，不予置评》视频播放器" lang="zh-CN">
+    <form method="dialog">
+      <button type="submit" aria-label="关闭播放器" autofocus>×</button>
+    </form>
+    <video controls playsinline preload="none" poster="images/video-my-life/04.webp" aria-label="《我的人生，不予置评》">
+      <source src="videos/my-life.mp4" type="video/mp4">
+      <a href="videos/my-life.mp4">打开《我的人生，不予置评》视频</a>
+    </video>
+  </dialog>
+  <dialog class="video-player" id="cultural-vein-video-player" aria-label="《文脉新绎》视频播放器" lang="zh-CN">
+    <form method="dialog">
+      <button type="submit" aria-label="关闭播放器" autofocus>×</button>
+    </form>
+    <video controls playsinline preload="none" poster="images/video-cultural-vein/03.webp" aria-label="《文脉新绎》">
+      <source src="videos/cultural-vein.mp4" type="video/mp4">
+      <a href="videos/cultural-vein.mp4">打开《文脉新绎》视频</a>
+    </video>
+  </dialog>
+</body>
+</html>
