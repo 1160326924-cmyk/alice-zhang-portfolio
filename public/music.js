@@ -32,4 +32,6 @@ document.addEventListener('click', event => {
   if (music.paused) playMusic();
 }, { capture: true, signal: autoplayFallback.signal });
 
-playMusic();
+updateControl();
+if (music.paused) playMusic();
+else autoplayFallback.abort();
