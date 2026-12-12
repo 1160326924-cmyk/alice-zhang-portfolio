@@ -19,6 +19,7 @@ const players = [...dialog.querySelectorAll('.video-stills__frame--play')].map(b
   const player = document.getElementById(button.getAttribute('aria-controls'));
   const video = player.querySelector('video');
   button.addEventListener('click', () => {
+    if (!video.poster) video.poster = video.dataset.poster;
     player.showModal();
     video.play().catch(() => {
       // The native controls remain available when playback requires a second gesture.

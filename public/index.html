@@ -6,7 +6,7 @@
   <meta name="description" content="Alice Zhang’s personal portfolio in marketing, creativity, photography and design.">
   <meta name="theme-color" content="#fff8ed">
   <title>Alice Zhang — Portfolio</title>
-  <link rel="icon" href="images/sticker-stars.png" type="image/png">
+  <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css?v=daylight-player">
   <script src="navigation.js" defer></script>
   <script src="music.js?v=autoplay" defer></script>
@@ -15,12 +15,12 @@
   <script src="vendor/gsap-scroll-trigger-3.13.0.min.js" defer></script>
   <script src="confetti.js" type="module"></script>
   <script src="about.js" type="module"></script>
-  <script src="experience.js" type="module"></script>
+  <script src="experience.js?v=lazy-media" type="module"></script>
   <script src="internship-gallery.js" type="module"></script>
   <script src="creative-works.js" type="module"></script>
   <script src="design-gallery.js?v=collage-selection" type="module"></script>
   <script src="photography.js" type="module"></script>
-  <script src="video-gallery.js" type="module"></script>
+  <script src="video-gallery.js?v=lazy-media" type="module"></script>
   <script src="vibe-gallery.js?v=lvji-code-toggle" type="module"></script>
   <script src="contact.js" type="module"></script>
 </head>
@@ -37,7 +37,7 @@
         <span>Taylor Swift-Daylight</span>
       </button>
     </nav>
-    <audio id="portfolio-music" src="audio/daylight.mp3" autoplay preload="auto"></audio>
+    <audio id="portfolio-music" src="audio/daylight-web.mp3" autoplay preload="auto"></audio>
   </header>
 
   <main>
@@ -56,9 +56,9 @@
             <div class="decorations" aria-hidden="true">
               <span class="piece gingham-paper"></span>
               <span class="piece paper-scrap"></span>
-              <img class="piece film" src="images/sticker-film.png" alt="" draggable="false">
-              <img class="piece flowers" src="images/sticker-flowers.png" alt="" draggable="false">
-              <img class="piece gold-stars" src="images/sticker-stars.png" alt="" draggable="false">
+              <img class="piece film" src="images/sticker-film.webp" alt="" draggable="false">
+              <img class="piece flowers" src="images/sticker-flowers.webp" alt="" draggable="false">
+              <img class="piece gold-stars" src="images/sticker-stars.webp" alt="" draggable="false">
               <span class="piece satin-ribbon"></span>
               <span class="piece coffee-sticker"></span>
             </div>
@@ -68,7 +68,7 @@
             </figure>
 
             <a class="piece sticker sticker--id" href="#about" aria-label="About Me">
-              <img class="sticker-object badge" src="images/sticker-id-card.png" alt="" width="897" height="667" draggable="false">
+              <img class="sticker-object badge" src="images/sticker-id-card.webp" alt="" width="897" height="667" draggable="false">
               <span class="sticker-label" aria-hidden="true">About Me</span>
             </a>
 
@@ -82,7 +82,7 @@
 
             <a class="piece sticker sticker--camera" href="#creative-works" aria-label="Creative Works">
               <span class="sticker-object camera" aria-hidden="true">
-                <img src="images/sticker-camera.png" alt="" width="263" height="282" draggable="false">
+                <img src="images/sticker-camera.webp" alt="" width="263" height="282" draggable="false">
                 <span class="lens-light"></span>
               </span>
               <span class="sticker-label" aria-hidden="true">Creative Works</span>
@@ -321,9 +321,9 @@
             <span class="contact-phone__art" aria-hidden="true">
               <span class="contact-phone__waves"></span>
               <canvas class="contact-phone__cord"></canvas>
-              <img class="contact-phone__base" src="images/contact-phone-base.webp" alt="" width="600" height="621" draggable="false">
+              <img class="contact-phone__base" src="images/contact-phone-base.webp" alt="" width="600" height="621" draggable="false" loading="lazy">
               <span class="contact-phone__receiver">
-                <img src="images/contact-phone-receiver.webp" alt="" width="850" height="274" draggable="false">
+                <img src="images/contact-phone-receiver.webp" alt="" width="850" height="274" draggable="false" loading="lazy">
                 <span class="contact-phone__socket"></span>
               </span>
             </span>
@@ -360,19 +360,19 @@
             <div class="postcard-gallery__track" role="region" aria-label="xTool 实习作品，可横向滑动" tabindex="0">
               <div class="postcard-gallery__slide">
                 <h3>01 广告素材</h3>
-                <div class="postcard-gallery__frame"><video src="xtool-media/ad-1.mp4" poster="xtool-media/ad-1.jpg" controls playsinline preload="none" aria-label="广告素材视频 1"></video></div>
+                <div class="postcard-gallery__frame"><video src="xtool-media/ad-1.mp4?v=compact" data-poster="xtool-media/ad-1.jpg" controls playsinline preload="none" aria-label="广告素材视频 1"></video></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>01 广告素材</h3>
-                <div class="postcard-gallery__frame"><video src="xtool-media/ad-2.mp4" poster="xtool-media/ad-2.jpg" controls playsinline preload="none" aria-label="广告素材视频 2"></video></div>
+                <div class="postcard-gallery__frame"><video src="xtool-media/ad-2.mp4?v=compact" data-poster="xtool-media/ad-2.jpg" controls playsinline preload="none" aria-label="广告素材视频 2"></video></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>01 广告素材</h3>
-                <div class="postcard-gallery__frame"><video src="xtool-media/ad-3.mp4" poster="xtool-media/ad-3.jpg" controls playsinline preload="none" aria-label="广告素材视频 3"></video></div>
+                <div class="postcard-gallery__frame"><video src="xtool-media/ad-3.mp4?v=compact" data-poster="xtool-media/ad-3.jpg" controls playsinline preload="none" aria-label="广告素材视频 3"></video></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>01 广告素材</h3>
-                <div class="postcard-gallery__frame"><video class="postcard-gallery__video--square" src="xtool-media/ad-4.mp4" poster="xtool-media/ad-4.jpg" controls playsinline preload="none" aria-label="广告素材视频 4"></video></div>
+                <div class="postcard-gallery__frame"><video class="postcard-gallery__video--square" src="xtool-media/ad-4.mp4?v=compact" data-poster="xtool-media/ad-4.jpg" controls playsinline preload="none" aria-label="广告素材视频 4"></video></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>02 爆款视频拆解</h3>
@@ -444,15 +444,15 @@
               </div>
               <div class="postcard-gallery__slide">
                 <h3>02 达人视频案例</h3>
-                <div class="postcard-gallery__frame"><a href="cupshe-media/case-2.png" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 2原图"><img src="cupshe-media/case-2.png" alt="达人视频案例 2" loading="lazy"></a></div>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-2.webp" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 2原图"><img src="cupshe-media/case-2.webp" alt="达人视频案例 2" loading="lazy"></a></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>02 达人视频案例</h3>
-                <div class="postcard-gallery__frame"><a href="cupshe-media/case-3.png" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 3原图"><img src="cupshe-media/case-3.png" alt="达人视频案例 3" loading="lazy"></a></div>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-3.webp" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 3原图"><img src="cupshe-media/case-3.webp" alt="达人视频案例 3" loading="lazy"></a></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>02 达人视频案例</h3>
-                <div class="postcard-gallery__frame"><a href="cupshe-media/case-4.png" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 4原图"><img src="cupshe-media/case-4.png" alt="达人视频案例 4" loading="lazy"></a></div>
+                <div class="postcard-gallery__frame"><a href="cupshe-media/case-4.webp" target="_blank" rel="noopener" aria-label="在新标签页查看达人视频案例 4原图"><img src="cupshe-media/case-4.webp" alt="达人视频案例 4" loading="lazy"></a></div>
               </div>
               <div class="postcard-gallery__slide">
                 <h3>02 达人视频案例</h3>
@@ -521,57 +521,57 @@
                 <span class="vibe-story__code-show">点击查看二维码</span>
                 <span class="vibe-story__code-hide">收起二维码</span>
               </summary>
-              <img src="images/lvji/mini-program-code.jpg" alt="旅迹喵微信小程序码" width="430" height="430" decoding="async">
+              <img src="images/lvji/mini-program-code.jpg" alt="旅迹喵微信小程序码" width="430" height="430" decoding="async" loading="lazy">
             </details>
             <div class="vibe-carousel__stage" id="vibe-phone-slides">
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 1 张，共 10 张" aria-hidden="false">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/01.webp" alt="旅迹喵首页" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/01.webp" alt="旅迹喵首页" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 2 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/02.webp" alt="发现页与收藏清单" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/02.webp" alt="发现页与收藏清单" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 3 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/03.webp" alt="上海美食清单" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/03.webp" alt="上海美食清单" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 4 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/04.webp" alt="上海旅程行程" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/04.webp" alt="上海旅程行程" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 5 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/05.webp" alt="北京旅程行李清单" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/05.webp" alt="北京旅程行李清单" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 6 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/06.webp" alt="记录旅途照片和感想" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/06.webp" alt="记录旅途照片和感想" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 7 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/07.webp" alt="上海旅程的照片与记录" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/07.webp" alt="上海旅程的照片与记录" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 8 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/08.webp" alt="上海旅程回顾与评分" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/08.webp" alt="上海旅程回顾与评分" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 9 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/09.webp" alt="点亮北京的旅行成就" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/09.webp" alt="点亮北京的旅行成就" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
               <div class="vibe-phone vibe-carousel__slide vibe-phone--slide" role="group" aria-label="第 10 张，共 10 张" aria-hidden="true">
                 <div class="vibe-phone__screen">
-                  <img src="images/lvji/10.webp" alt="我的足迹地图" width="745" height="1620" decoding="async">
+                  <img src="images/lvji/10.webp" alt="我的足迹地图" width="745" height="1620" decoding="async" loading="lazy">
                 </div>
               </div>
             </div>
@@ -758,7 +758,7 @@
               <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
             </span>
             <span class="video-film__window">
-              <img src="images/video-journey-together.png" width="373" height="210" alt="" draggable="false">
+              <img src="images/video-journey-together.png" width="373" height="210" alt="" draggable="false" loading="lazy">
             </span>
             <span class="video-film__perforations" aria-hidden="true">
               <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -769,7 +769,7 @@
               <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
             </span>
             <span class="video-film__window">
-              <img src="images/video-my-life/04.webp" width="1200" height="677" alt="" draggable="false">
+              <img src="images/video-my-life/04.webp" width="1200" height="677" alt="" draggable="false" loading="lazy">
             </span>
             <span class="video-film__perforations" aria-hidden="true">
               <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -780,7 +780,7 @@
               <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
             </span>
             <span class="video-film__window video-film__window--screen">
-              <img src="images/video-cultural-vein/02.webp" width="1200" height="713" alt="" draggable="false">
+              <img src="images/video-cultural-vein/02.webp" width="1200" height="713" alt="" draggable="false" loading="lazy">
             </span>
             <span class="video-film__perforations" aria-hidden="true">
               <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -891,7 +891,7 @@
     <form method="dialog">
       <button type="submit" aria-label="关闭播放器" autofocus>×</button>
     </form>
-    <video controls playsinline preload="none" poster="images/video-journey-together.png" aria-label="《医路同行》">
+    <video controls playsinline preload="none" data-poster="images/video-journey-together.png" aria-label="《医路同行》">
       <source src="videos/journey-together.mp4" type="video/mp4">
       <a href="videos/journey-together.mp4">打开《医路同行》视频</a>
     </video>
@@ -900,7 +900,7 @@
     <form method="dialog">
       <button type="submit" aria-label="关闭播放器" autofocus>×</button>
     </form>
-    <video controls playsinline preload="none" poster="images/video-my-life/04.webp" aria-label="《我的人生，不予置评》">
+    <video controls playsinline preload="none" data-poster="images/video-my-life/04.webp" aria-label="《我的人生，不予置评》">
       <source src="videos/my-life.mp4" type="video/mp4">
       <a href="videos/my-life.mp4">打开《我的人生，不予置评》视频</a>
     </video>
@@ -909,7 +909,7 @@
     <form method="dialog">
       <button type="submit" aria-label="关闭播放器" autofocus>×</button>
     </form>
-    <video controls playsinline preload="none" poster="images/video-cultural-vein/03.webp" aria-label="《文脉新绎》">
+    <video controls playsinline preload="none" data-poster="images/video-cultural-vein/03.webp" aria-label="《文脉新绎》">
       <source src="videos/cultural-vein.mp4" type="video/mp4">
       <a href="videos/cultural-vein.mp4">打开《文脉新绎》视频</a>
     </video>

@@ -20,12 +20,20 @@ document.querySelectorAll('.experience-card').forEach(card => {
   const layout = postcard.querySelector('.experience-postcard__layout');
   const story = postcard.querySelector('.experience-postcard__story');
 
+  function showPostcard() {
+    for (const video of postcard.querySelectorAll('video[data-poster]')) {
+      video.poster = video.dataset.poster;
+      delete video.dataset.poster;
+    }
+    postcard.showModal();
+  }
+
   card.addEventListener('click', async () => {
     if (turning || postcard.open) return;
     card.focus({ preventScroll: true });
 
     if (reducedMotion.matches) {
-      postcard.showModal();
+      showPostcard();
       return;
     }
 
@@ -38,7 +46,7 @@ document.querySelectorAll('.experience-card').forEach(card => {
 
     try {
       await flip.finished;
-      postcard.showModal();
+      showPostcard();
       unfoldPostcard(postcard, stamp);
     } finally {
       flip.cancel();
