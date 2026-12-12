@@ -118,6 +118,8 @@ img { display: block; max-width: 100%; }
   gap: clamp(.9rem, 4vw, 4.1rem);
   height: 100%;
   padding-inline: .55rem;
+  --nav-label-size: .75rem;
+  --nav-label-spacing: .105em;
 }
 
 .site-nav a {
@@ -126,9 +128,9 @@ img { display: block; max-width: 100%; }
   place-items: center;
   min-width: 2.75rem;
   color: #604841;
-  font-size: .75rem;
+  font-size: var(--nav-label-size);
   font-weight: 700;
-  letter-spacing: .105em;
+  letter-spacing: var(--nav-label-spacing);
   text-align: center;
   text-decoration: none;
   text-transform: uppercase;
@@ -151,6 +153,51 @@ img { display: block; max-width: 100%; }
   outline: 2px solid var(--cherry);
   outline-offset: 5px;
   border-radius: 3px;
+}
+
+.site-nav__music {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: clamp(.75rem, 2.15vw, 2.1rem);
+  display: inline-flex;
+  align-items: center;
+  gap: .47rem;
+  border: 0;
+  padding: 0 .15rem;
+  background: transparent;
+  color: #604841;
+  font: 700 var(--nav-label-size)/1.2 var(--text-font);
+  letter-spacing: var(--nav-label-spacing);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.site-nav__music:is(:hover, :focus-visible) { color: var(--cherry); }
+
+.site-nav__music:focus-visible {
+  outline: 2px solid var(--cherry);
+  outline-offset: -.18rem;
+  border-radius: .2rem;
+}
+
+.site-nav__music-icon {
+  width: .7rem;
+  height: .7rem;
+  background: currentColor;
+  clip-path: polygon(12% 0, 100% 50%, 12% 100%);
+}
+
+.site-nav__music.is-playing .site-nav__music-icon {
+  border-inline: .19rem solid currentColor;
+  background: transparent;
+  clip-path: none;
+}
+
+@media (min-width: 651px) and (max-width: 960px) {
+  .site-nav {
+    gap: clamp(.75rem, 2.8vw, 1.8rem);
+    padding-inline-end: 12rem;
+  }
 }
 
 section:focus { outline: none; }
@@ -3380,10 +3427,20 @@ body:has(.video-gallery[open]) { overflow: hidden; }
 }
 
 @media (max-width: 650px) {
-  :root { --header-height: 3.35rem; }
+  :root { --header-height: 4.85rem; }
 
-  .site-nav { gap: clamp(.1rem, 2vw, 1.25rem); justify-content: space-evenly; }
-  .site-nav a { font-size: clamp(.59rem, 2.35vw, .73rem); letter-spacing: .045em; }
+  .site-nav {
+    --nav-label-size: clamp(.59rem, 2.35vw, .73rem);
+    --nav-label-spacing: .045em;
+    gap: clamp(.1rem, 2vw, 1.25rem);
+    justify-content: space-evenly;
+    padding-block-end: 1.5rem;
+  }
+
+  .site-nav__music {
+    inset-block: auto 0;
+    height: 1.5rem;
+  }
   .site-nav a:focus-visible { outline-offset: 0; }
   .home { padding-inline: .85rem; }
 
