@@ -21,16 +21,28 @@ music.addEventListener('pause', updateControl);
 music.addEventListener('ended', updateControl);
 
 control.addEventListener('click', () => {
-  autoplayFallback.abort();
-  if (music.paused) playMusic();
-  else music.pause();
+  if (music.paused) {
+    playMusic();
+  } else {
+    autoplayFallback.abort();
+    music.pause();
+  }
 });
 
-document.addEventListener('click', event => {
+function resumeOnInteraction(event) {
   if (!event.isTrusted || control.contains(event.target)) return;
-  autoplayFallback.abort();
+  if (event.type === 'pointerdown' && event.pointerType !== 'mouse') return;
+  if (event.type === 'pointerup' && event.pointerType === 'mouse') return;
+  if (event.type === 'keydown' && navigator.userActivation?.isActive === false) return;
   if (music.paused) playMusic();
-}, { capture: true, signal: autoplayFallback.signal });
+}
+
+for (const type of ['pointerdown', 'pointerup', 'keydown', 'click']) {
+  document.addEventListener(type, resumeOnInteraction, {
+    capture: true,
+    signal: autoplayFallback.signal,
+  });
+}
 
 updateControl();
 if (music.paused) playMusic();
