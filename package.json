@@ -1,0 +1,14 @@
+{
+  "name": "alice-zhang-portfolio",
+  "version": "1.0.0",
+  "description": "Alice Zhang's personal portfolio in marketing, creativity, photography and design.",
+  "type": "module",
+  "scripts": {
+    "postinstall": "echo 'Dependencies installed successfully'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "devDependencies": {},
+  "private": true
+}
